@@ -1,6 +1,9 @@
 Welcome to the workwiki wiki!
 
 
+***
+
+
 Shell
 
 1. 删除文件中“名称”只出现一次的行
@@ -25,3 +28,4 @@ Shell
 * **5 string_def abc**
 * **f1 hehe string_def**
 * **f2 hehe string_def**
+***
